@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "id": "umbrella",
+      "patch": [
+        {"shot": "S01", "field": "umbrellaColor", "value": "Cobalt blue"},
+        {"shot": "S02", "field": "umbrellaColor", "value": "Cobalt blue"},
+        {"shot": "S03", "field": "umbrellaColor", "value": "Cobalt blue"},
+        {"shot": "S05", "field": "umbrellaColor", "value": "Cobalt blue"},
+        {"shot": "S06", "field": "umbrellaColor", "value": "Cobalt blue"},
+        {"shot": "S07", "field": "umbrellaColor", "value": "Cobalt blue"},
+        {"shot": "S09", "field": "umbrellaColor", "value": "Cobalt blue"},
+        {"shot": "S12", "field": "umbrellaColor", "value": "Cobalt blue"}
+      ]
+    },
+    {
+      "id": "hand",
+      "patch": [
+        {"shot": "S07", "field": "keyHand", "value": "Left"},
+        {"shot": "S08", "field": "keyHand", "value": "Left"},
+        {"shot": "S09", "field": "keyHand", "value": "Left"}
+      ]
+    },
+    {
+      "id": "number",
+      "patch": [
+        {"shot": "S03", "field": "claimNumber", "value": "681"},
+        {"shot": "S05", "field": "claimNumber", "value": "681"},
+        {"shot": "S06", "field": "claimNumber", "value": "681"},
+        {"shot": "S08", "field": "claimNumber", "value": "681"},
+        {"shot": "S12", "field": "claimNumber", "value": "681"}
+      ]
+    },
+    {
+      "id": "lamp",
+      "patch": [
+        {"shot": "S01", "field": "lampTone", "value": "Cool white"},
+        {"shot": "S02", "field": "lampTone", "value": "Cool white"},
+        {"shot": "S03", "field": "lampTone", "value": "Cool white"},
+        {"shot": "S04", "field": "lampTone", "value": "Cool white"},
+        {"shot": "S05", "field": "lampTone", "value": "Cool white"},
+        {"shot": "S06", "field": "lampTone", "value": "Cool white"},
+        {"shot": "S09", "field": "lampTone", "value": "Cool white"},
+        {"shot": "S10", "field": "lampTone", "value": "Cool white"},
+        {"shot": "S11", "field": "lampTone", "value": "Cool white"},
+        {"shot": "S12", "field": "lampTone", "value": "Cool white"}
+      ]
+    },
+    {
+      "id": "scarf",
+      "patch": [
+        {"shot": "S02", "field": "meiScarf", "value": "Moss green silk"},
+        {"shot": "S04", "field": "meiScarf", "value": "Moss green silk"},
+        {"shot": "S07", "field": "meiScarf", "value": "Moss green silk"},
+        {"shot": "S10", "field": "meiScarf", "value": "Moss green silk"},
+        {"shot": "S12", "field": "meiScarf", "value": "Moss green silk"}
+      ]
+    },
+    {
+      "id": "lining",
+      "patch": [
+        {"shot": "S09", "field": "caseLining", "value": "Navy satin"},
+        {"shot": "S11", "field": "caseLining", "value": "Navy satin"},
+        {"shot": "S12", "field": "caseLining", "value": "Navy satin"}
+      ]
+    }
+  ]
+}

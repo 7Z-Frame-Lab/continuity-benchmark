@@ -1,0 +1,275 @@
+{
+  "title": "The Last Claim",
+  "shotCount": 12,
+  "caseCount": 6,
+  "runs": {
+    "no_change": {
+      "summary": {
+        "expected": 34,
+        "correct": 0,
+        "missed": 34,
+        "wrong": 0,
+        "unwanted": 0,
+        "perfectCases": 0,
+        "exactCaseRate": 0.0
+      },
+      "cases": [
+        {
+          "id": "umbrella",
+          "expected": 8,
+          "correct": 0,
+          "missed": 8,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        },
+        {
+          "id": "hand",
+          "expected": 3,
+          "correct": 0,
+          "missed": 3,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        },
+        {
+          "id": "number",
+          "expected": 5,
+          "correct": 0,
+          "missed": 5,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        },
+        {
+          "id": "lamp",
+          "expected": 10,
+          "correct": 0,
+          "missed": 10,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        },
+        {
+          "id": "scarf",
+          "expected": 5,
+          "correct": 0,
+          "missed": 5,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        },
+        {
+          "id": "lining",
+          "expected": 3,
+          "correct": 0,
+          "missed": 3,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        }
+      ]
+    },
+    "first_only": {
+      "summary": {
+        "expected": 34,
+        "correct": 6,
+        "missed": 28,
+        "wrong": 0,
+        "unwanted": 0,
+        "perfectCases": 0,
+        "exactCaseRate": 0.0
+      },
+      "cases": [
+        {
+          "id": "umbrella",
+          "expected": 8,
+          "correct": 1,
+          "missed": 7,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        },
+        {
+          "id": "hand",
+          "expected": 3,
+          "correct": 1,
+          "missed": 2,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        },
+        {
+          "id": "number",
+          "expected": 5,
+          "correct": 1,
+          "missed": 4,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        },
+        {
+          "id": "lamp",
+          "expected": 10,
+          "correct": 1,
+          "missed": 9,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        },
+        {
+          "id": "scarf",
+          "expected": 5,
+          "correct": 1,
+          "missed": 4,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        },
+        {
+          "id": "lining",
+          "expected": 3,
+          "correct": 1,
+          "missed": 2,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": false
+        }
+      ]
+    },
+    "all_shots": {
+      "summary": {
+        "expected": 34,
+        "correct": 34,
+        "missed": 0,
+        "wrong": 0,
+        "unwanted": 38,
+        "perfectCases": 0,
+        "exactCaseRate": 0.0
+      },
+      "cases": [
+        {
+          "id": "umbrella",
+          "expected": 8,
+          "correct": 8,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 4,
+          "perfect": false
+        },
+        {
+          "id": "hand",
+          "expected": 3,
+          "correct": 3,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 9,
+          "perfect": false
+        },
+        {
+          "id": "number",
+          "expected": 5,
+          "correct": 5,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 7,
+          "perfect": false
+        },
+        {
+          "id": "lamp",
+          "expected": 10,
+          "correct": 10,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 2,
+          "perfect": false
+        },
+        {
+          "id": "scarf",
+          "expected": 5,
+          "correct": 5,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 7,
+          "perfect": false
+        },
+        {
+          "id": "lining",
+          "expected": 3,
+          "correct": 3,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 9,
+          "perfect": false
+        }
+      ]
+    },
+    "reference": {
+      "summary": {
+        "expected": 34,
+        "correct": 34,
+        "missed": 0,
+        "wrong": 0,
+        "unwanted": 0,
+        "perfectCases": 6,
+        "exactCaseRate": 1.0
+      },
+      "cases": [
+        {
+          "id": "umbrella",
+          "expected": 8,
+          "correct": 8,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": true
+        },
+        {
+          "id": "hand",
+          "expected": 3,
+          "correct": 3,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": true
+        },
+        {
+          "id": "number",
+          "expected": 5,
+          "correct": 5,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": true
+        },
+        {
+          "id": "lamp",
+          "expected": 10,
+          "correct": 10,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": true
+        },
+        {
+          "id": "scarf",
+          "expected": 5,
+          "correct": 5,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": true
+        },
+        {
+          "id": "lining",
+          "expected": 3,
+          "correct": 3,
+          "missed": 0,
+          "wrong": 0,
+          "unwanted": 0,
+          "perfect": true
+        }
+      ]
+    }
+  }
+}
