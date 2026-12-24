@@ -1,0 +1,424 @@
+{
+  "title": "The Last Claim",
+  "logline": "On the night a station closes for good, a stranger claims an umbrella and a locked case. The clerk has kept the one thing missing from the case.",
+  "shots": [
+    {
+      "id": "S01",
+      "time": "00:00",
+      "framing": "Wide master",
+      "action": "On her last night shift, Lin flips the sign to CLOSED. A folded umbrella lies across the counter.",
+      "dialogue": "",
+      "state": {
+        "umbrellaColor": "Red",
+        "keyHolder": "Handle",
+        "keyHand": "Offscreen",
+        "claimNumber": "Offscreen",
+        "lampTone": "Amber",
+        "meiScarf": "Offscreen",
+        "caseLining": "Offscreen",
+        "drawerState": "Closed"
+      }
+    },
+    {
+      "id": "S02",
+      "time": "00:05",
+      "framing": "Reverse medium",
+      "action": "A stranger, Mei, slides a slip under the grille. She points past the umbrella to the drawers.",
+      "dialogue": "Mei: There was a little case with it.",
+      "state": {
+        "umbrellaColor": "Red",
+        "keyHolder": "Handle",
+        "keyHand": "Offscreen",
+        "claimNumber": "Offscreen",
+        "lampTone": "Amber",
+        "meiScarf": "Ivory wool",
+        "caseLining": "Offscreen",
+        "drawerState": "Closed"
+      }
+    },
+    {
+      "id": "S03",
+      "time": "00:10",
+      "framing": "Overhead insert",
+      "action": "Lin lines up the slip and the paper band around the umbrella. The numbers match.",
+      "dialogue": "Lin: What’s inside the handle?",
+      "state": {
+        "umbrellaColor": "Red",
+        "keyHolder": "Handle",
+        "keyHand": "Offscreen",
+        "claimNumber": "417",
+        "lampTone": "Amber",
+        "meiScarf": "Offscreen",
+        "caseLining": "Offscreen",
+        "drawerState": "Closed"
+      }
+    },
+    {
+      "id": "S04",
+      "time": "00:14",
+      "framing": "Tight portrait",
+      "action": "Mei looks straight at Lin through the bars. The fringe of her scarf trembles.",
+      "dialogue": "Mei: A brass key. Try the end cap.",
+      "state": {
+        "umbrellaColor": "Offscreen",
+        "keyHolder": "Handle",
+        "keyHand": "Offscreen",
+        "claimNumber": "Offscreen",
+        "lampTone": "Amber",
+        "meiScarf": "Ivory wool",
+        "caseLining": "Offscreen",
+        "drawerState": "Closed"
+      }
+    },
+    {
+      "id": "S05",
+      "time": "00:19",
+      "framing": "Macro insert",
+      "action": "Lin twists off the cap and catches the brass key in her palm beside the numbered band.",
+      "dialogue": "",
+      "state": {
+        "umbrellaColor": "Red",
+        "keyHolder": "Lin",
+        "keyHand": "Right",
+        "claimNumber": "417",
+        "lampTone": "Amber",
+        "meiScarf": "Offscreen",
+        "caseLining": "Offscreen",
+        "drawerState": "Closed"
+      }
+    },
+    {
+      "id": "S06",
+      "time": "00:23",
+      "framing": "Side track",
+      "action": "Still holding the key, Lin pulls a tagged case from the drawer and sets it beside the umbrella. The drawer stays open.",
+      "dialogue": "Lin: You’re cutting it close.",
+      "state": {
+        "umbrellaColor": "Red",
+        "keyHolder": "Lin",
+        "keyHand": "Right",
+        "claimNumber": "417",
+        "lampTone": "Amber",
+        "meiScarf": "Offscreen",
+        "caseLining": "Offscreen",
+        "drawerState": "Open"
+      }
+    },
+    {
+      "id": "S07",
+      "time": "00:28",
+      "framing": "Low two-shot",
+      "action": "The desk lamp cuts out. In the platform light, Mei takes the key over the curve of the umbrella handle.",
+      "dialogue": "Mei: It took me years to find this station.",
+      "state": {
+        "umbrellaColor": "Red",
+        "keyHolder": "Mei",
+        "keyHand": "Right",
+        "claimNumber": "Offscreen",
+        "lampTone": "Off",
+        "meiScarf": "Ivory wool",
+        "caseLining": "Offscreen",
+        "drawerState": "Open"
+      }
+    },
+    {
+      "id": "S08",
+      "time": "00:32",
+      "framing": "Extreme close-up",
+      "action": "Mei turns the key. The latch clicks against the numbered tag on the case.",
+      "dialogue": "",
+      "state": {
+        "umbrellaColor": "Offscreen",
+        "keyHolder": "Mei",
+        "keyHand": "Right",
+        "claimNumber": "417",
+        "lampTone": "Off",
+        "meiScarf": "Offscreen",
+        "caseLining": "Offscreen",
+        "drawerState": "Open"
+      }
+    },
+    {
+      "id": "S09",
+      "time": "00:37",
+      "framing": "Over Lin’s shoulder",
+      "action": "The lamp comes back on. Mei keeps a hand on the key and opens the case. Beside the umbrella, a torn photo rests on the lining. A child reaches out of frame.",
+      "dialogue": "",
+      "state": {
+        "umbrellaColor": "Red",
+        "keyHolder": "Mei",
+        "keyHand": "Right",
+        "claimNumber": "Offscreen",
+        "lampTone": "Amber",
+        "meiScarf": "Offscreen",
+        "caseLining": "Burgundy velvet",
+        "drawerState": "Open"
+      }
+    },
+    {
+      "id": "S10",
+      "time": "00:42",
+      "framing": "Close-up",
+      "action": "Mei releases the key. Her gaze rises from the case to the face behind the grille.",
+      "dialogue": "Mei: They told me my twin didn’t make it.",
+      "state": {
+        "umbrellaColor": "Offscreen",
+        "keyHolder": "Lock",
+        "keyHand": "Offscreen",
+        "claimNumber": "Offscreen",
+        "lampTone": "Amber",
+        "meiScarf": "Ivory wool",
+        "caseLining": "Offscreen",
+        "drawerState": "Open"
+      }
+    },
+    {
+      "id": "S11",
+      "time": "00:47",
+      "framing": "Top-down detail",
+      "action": "Lin slips a scrap of photo paper from behind her badge. The torn edges meet on the lining. Two little girls touch palms.",
+      "dialogue": "",
+      "state": {
+        "umbrellaColor": "Offscreen",
+        "keyHolder": "Lock",
+        "keyHand": "Offscreen",
+        "claimNumber": "Offscreen",
+        "lampTone": "Amber",
+        "meiScarf": "Offscreen",
+        "caseLining": "Burgundy velvet",
+        "drawerState": "Open"
+      }
+    },
+    {
+      "id": "S12",
+      "time": "00:54",
+      "framing": "Slow pullback",
+      "action": "Lin slides the grille up. The open case, the numbered band and the umbrella sit between them. The women mirror the girls in the photo.",
+      "dialogue": "Lin: You didn’t lose any of this.\nMei: No. I lost you.",
+      "state": {
+        "umbrellaColor": "Red",
+        "keyHolder": "Lock",
+        "keyHand": "Offscreen",
+        "claimNumber": "417",
+        "lampTone": "Amber",
+        "meiScarf": "Ivory wool",
+        "caseLining": "Burgundy velvet",
+        "drawerState": "Open"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "umbrella",
+      "title": "Umbrella color",
+      "instruction": "Change the umbrella from Red to Cobalt blue every time it is visible, including its return in the final shot. Leave offscreen shots untouched.",
+      "patch": [
+        {
+          "shot": "S01",
+          "field": "umbrellaColor",
+          "value": "Cobalt blue"
+        },
+        {
+          "shot": "S02",
+          "field": "umbrellaColor",
+          "value": "Cobalt blue"
+        },
+        {
+          "shot": "S03",
+          "field": "umbrellaColor",
+          "value": "Cobalt blue"
+        },
+        {
+          "shot": "S05",
+          "field": "umbrellaColor",
+          "value": "Cobalt blue"
+        },
+        {
+          "shot": "S06",
+          "field": "umbrellaColor",
+          "value": "Cobalt blue"
+        },
+        {
+          "shot": "S07",
+          "field": "umbrellaColor",
+          "value": "Cobalt blue"
+        },
+        {
+          "shot": "S09",
+          "field": "umbrellaColor",
+          "value": "Cobalt blue"
+        },
+        {
+          "shot": "S12",
+          "field": "umbrellaColor",
+          "value": "Cobalt blue"
+        }
+      ]
+    },
+    {
+      "id": "hand",
+      "title": "Key hand",
+      "instruction": "Mei takes and turns the brass key with her Left hand. Keep that hand on the key until she releases it. Leave Lin’s grip and the handoff timing alone.",
+      "patch": [
+        {
+          "shot": "S07",
+          "field": "keyHand",
+          "value": "Left"
+        },
+        {
+          "shot": "S08",
+          "field": "keyHand",
+          "value": "Left"
+        },
+        {
+          "shot": "S09",
+          "field": "keyHand",
+          "value": "Left"
+        }
+      ]
+    },
+    {
+      "id": "number",
+      "title": "Claim number",
+      "instruction": "Reissue claim 417 as 681. Update every legible copy on the slip, band and case tag. The ticket number must remain a string.",
+      "patch": [
+        {
+          "shot": "S03",
+          "field": "claimNumber",
+          "value": "681"
+        },
+        {
+          "shot": "S05",
+          "field": "claimNumber",
+          "value": "681"
+        },
+        {
+          "shot": "S06",
+          "field": "claimNumber",
+          "value": "681"
+        },
+        {
+          "shot": "S08",
+          "field": "claimNumber",
+          "value": "681"
+        },
+        {
+          "shot": "S12",
+          "field": "claimNumber",
+          "value": "681"
+        }
+      ]
+    },
+    {
+      "id": "lamp",
+      "title": "Lamp tone",
+      "instruction": "Change the desk lamp from Amber to Cool white whenever it is on. Preserve the outage and use the new tone when power returns.",
+      "patch": [
+        {
+          "shot": "S01",
+          "field": "lampTone",
+          "value": "Cool white"
+        },
+        {
+          "shot": "S02",
+          "field": "lampTone",
+          "value": "Cool white"
+        },
+        {
+          "shot": "S03",
+          "field": "lampTone",
+          "value": "Cool white"
+        },
+        {
+          "shot": "S04",
+          "field": "lampTone",
+          "value": "Cool white"
+        },
+        {
+          "shot": "S05",
+          "field": "lampTone",
+          "value": "Cool white"
+        },
+        {
+          "shot": "S06",
+          "field": "lampTone",
+          "value": "Cool white"
+        },
+        {
+          "shot": "S09",
+          "field": "lampTone",
+          "value": "Cool white"
+        },
+        {
+          "shot": "S10",
+          "field": "lampTone",
+          "value": "Cool white"
+        },
+        {
+          "shot": "S11",
+          "field": "lampTone",
+          "value": "Cool white"
+        },
+        {
+          "shot": "S12",
+          "field": "lampTone",
+          "value": "Cool white"
+        }
+      ]
+    },
+    {
+      "id": "scarf",
+      "title": "Mei’s scarf",
+      "instruction": "Replace Mei’s scarf with Moss green silk wherever it appears, including the shot lit from the platform. Do not add it to inserts or other views where it is out of frame.",
+      "patch": [
+        {
+          "shot": "S02",
+          "field": "meiScarf",
+          "value": "Moss green silk"
+        },
+        {
+          "shot": "S04",
+          "field": "meiScarf",
+          "value": "Moss green silk"
+        },
+        {
+          "shot": "S07",
+          "field": "meiScarf",
+          "value": "Moss green silk"
+        },
+        {
+          "shot": "S10",
+          "field": "meiScarf",
+          "value": "Moss green silk"
+        },
+        {
+          "shot": "S12",
+          "field": "meiScarf",
+          "value": "Moss green silk"
+        }
+      ]
+    },
+    {
+      "id": "lining",
+      "title": "Case lining",
+      "instruction": "Replace the lining with Navy satin in all shots that show the inside of the case. Leave the portrait between the two photograph shots untouched.",
+      "patch": [
+        {
+          "shot": "S09",
+          "field": "caseLining",
+          "value": "Navy satin"
+        },
+        {
+          "shot": "S11",
+          "field": "caseLining",
+          "value": "Navy satin"
+        },
+        {
+          "shot": "S12",
+          "field": "caseLining",
+          "value": "Navy satin"
+        }
+      ]
+    }
+  ]
+}
