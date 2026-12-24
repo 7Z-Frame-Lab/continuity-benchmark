@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.localqa/
+.DS_Store
+Thumbs.db
+/candidate.json
+/*-report.json
+/report.json
+/controls.json
+/prompts.json
